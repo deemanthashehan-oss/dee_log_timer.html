@@ -875,7 +875,7 @@ section{padding:88px 0}
 
       <div class="form-card reveal">
         <h3>Send an Enquiry</h3>
-        <p>Fill in the form below — we usually reply within 24 hours.</p>
+        <p>Fill in the form below — clicking submit will open WhatsApp to send the message directly to us.</p>
         <form id="enquiryForm" novalidate>
           <div class="form-row">
             <div class="field"><label for="name">Full Name <span class="req">*</span></label><input type="text" id="name" placeholder="e.g. Nimal Perera" required></div>
@@ -903,7 +903,7 @@ section{padding:88px 0}
           <div class="field"><label for="message">Message</label><textarea id="message" placeholder="Tell us a little about your requirements..."></textarea></div>
           <button type="submit" class="btn btn-primary">Submit Enquiry</button>
           <p class="form-note">Your details are kept private and never shared.</p>
-          <div class="form-msg" id="formMsg">✅ Thank you! Your enquiry has been received. We'll contact you shortly.</div>
+          <div class="form-msg" id="formMsg">✅ Thank you! WhatsApp is opening to send your enquiry...</div>
         </form>
       </div>
     </div>
@@ -1227,21 +1227,49 @@ section{padding:88px 0}
     );
   };
 
+  /* UPDATED: Form submits directly to WhatsApp */
   const form = document.getElementById('enquiryForm');
   const formMsg = document.getElementById('formMsg');
+  
   form.addEventListener('submit', function (e) {
     e.preventDefault();
+    
     const name = document.getElementById('name').value.trim();
     const phone = document.getElementById('phone').value.trim();
+    const email = document.getElementById('email').value.trim();
     const grade = document.getElementById('grade').value;
     const medium = document.getElementById('medium').value;
+    const message = document.getElementById('message').value.trim();
+
     if (!name || !phone || !grade || !medium) {
       alert('Please fill in your name, phone number, grade and medium.');
       return;
     }
+
+    // Construct the WhatsApp message
+    let waText = `*New Enquiry from Dee Academy Website*\n\n`;
+    waText += `*Name:* ${name}\n`;
+    waText += `*Phone:* ${phone}\n`;
+    if (email) waText += `*Email:* ${email}\n`;
+    waText += `*Grade:* ${grade}\n`;
+    waText += `*Medium:* ${medium}\n`;
+    if (message) waText += `*Message:* ${message}\n`;
+
+    // Encode the message for the URL
+    const encodedText = encodeURIComponent(waText);
+    const waUrl = `https://wa.me/94701038772?text=${encodedText}`;
+
+    // Open WhatsApp in a new tab
+    window.open(waUrl, '_blank');
+
+    // Show success message on the page
     formMsg.classList.add('show');
     form.reset();
-    setTimeout(function () { formMsg.classList.remove('show'); }, 7000);
+    
+    // Hide message after 7 seconds
+    setTimeout(function () { 
+      formMsg.classList.remove('show'); 
+    }, 7000);
   });
 
   document.getElementById('year').textContent = new Date().getFullYear();
