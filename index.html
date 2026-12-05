@@ -47,6 +47,30 @@ section{padding:88px 0}
 .btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
 .btn-sm{padding:10px 20px;font-size:.86rem;border-radius:10px}
 
+/* FLOATING WHATSAPP */
+.float-whatsapp {
+  position: fixed;
+  right: 22px;
+  bottom: 80px;
+  z-index: 95;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: 0 10px 24px rgba(37, 211, 102, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.float-whatsapp:hover {
+  transform: scale(1.1) translateY(-3px);
+  box-shadow: 0 14px 30px rgba(37, 211, 102, 0.5);
+  color: #fff;
+}
+
 /* HEADER */
 .site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s ease, box-shadow .3s ease}
 .site-header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(15,23,42,.06)}
@@ -339,6 +363,7 @@ section{padding:88px 0}
   .calc-app-head h3{font-size:1rem}
   .calc-panel{padding:18px}
   .calc-tabs-nav button{font-size:.75rem;padding:7px 12px}
+  .float-whatsapp{width:46px;height:46px;font-size:1.3rem;bottom:75px;right:18px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none !important;transition:none !important}
@@ -349,6 +374,11 @@ section{padding:88px 0}
 </head>
 
 <body>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/94701038772?text=Hi%20Dee%20Academy,%20I%20have%20a%20question." target="_blank" class="float-whatsapp" aria-label="Chat on WhatsApp">
+  💬
+</a>
 
 <header class="site-header" id="header">
   <div class="container nav-wrap">
@@ -390,7 +420,7 @@ section{padding:88px 0}
         sharpen problem-solving skills, and prepare students for school tests and the O/Level examination.
       </p>
       <div class="hero-actions">
-        <a href="#contact" class="btn btn-accent">Book a Free Trial Class →</a>
+        <a href="https://wa.me/94701038772?text=Hi%20Dee%20Academy,%20I'd%20like%20to%20book%20a%20free%20trial%20class." target="_blank" class="btn btn-accent">Book a Free Trial Class →</a>
         <a href="#calculators" class="btn btn-ghost">Try Our Calculators</a>
       </div>
       <div class="hero-badges">
@@ -473,7 +503,7 @@ section{padding:88px 0}
           <li class="assessment">Daily quizzes + unit tests</li>
           <li class="assessment">Term exam preparation</li>
         </ul>
-        <a href="#contact" class="class-link">Enrol now →</a>
+        <a href="https://wa.me/94701038772?text=Hi%20Dee%20Academy,%20I'd%20like%20to%20enrol%20in%20the%20Grade%209%20class." target="_blank" class="class-link">Enrol now →</a>
       </article>
       <article class="class-card featured reveal">
         <div class="class-icon ic-amber">G10</div>
@@ -488,7 +518,7 @@ section{padding:88px 0}
           <li class="assessment">Daily quizzes + unit tests</li>
           <li class="assessment">Term exam preparation</li>
         </ul>
-        <a href="#contact" class="class-link">Enrol now →</a>
+        <a href="https://wa.me/94701038772?text=Hi%20Dee%20Academy,%20I'd%20like%20to%20enrol%20in%20the%20Grade%2010%20class." target="_blank" class="class-link">Enrol now →</a>
       </article>
       <article class="class-card reveal">
         <div class="class-icon ic-mint">G11</div>
@@ -503,7 +533,7 @@ section{padding:88px 0}
           <li class="assessment">Daily quizzes + unit tests</li>
           <li class="assessment">Term exam preparation</li>
         </ul>
-        <a href="#contact" class="class-link">Enrol now →</a>
+        <a href="https://wa.me/94701038772?text=Hi%20Dee%20Academy,%20I'd%20like%20to%20enrol%20in%20the%20Grade%2011%20class." target="_blank" class="class-link">Enrol now →</a>
       </article>
       <article class="class-card reveal">
         <div class="class-icon ic-violet">★</div>
@@ -517,7 +547,7 @@ section{padding:88px 0}
           <li>Ideal for last-minute preparation</li>
           <li class="assessment">Practice quizzes &amp; mock tests</li>
         </ul>
-        <a href="#contact" class="class-link">Enrol now →</a>
+        <a href="https://wa.me/94701038772?text=Hi%20Dee%20Academy,%20I'd%20like%20to%20enrol%20in%20the%20Revision%20%26%20Paper%20Class." target="_blank" class="class-link">Enrol now →</a>
       </article>
     </div>
 
@@ -785,7 +815,7 @@ section{padding:88px 0}
       <div class="why-card reveal"><div class="why-icon">🌐</div><h3>English &amp; Sinhala Medium</h3><p>Learn in the language you're most comfortable with — separate classes for each medium.</p></div>
       <div class="why-card reveal"><div class="why-icon">📊</div><h3>Progress Tracking</h3><p>Daily quizzes, unit tests and term exams give you a clear picture of progress via mark sheets.</p></div>
       <div class="why-card reveal"><div class="why-icon">📚</div><h3>Quality Materials</h3><p>Carefully prepared notes, worksheets and model papers provided for every topic.</p></div>
-      <div class="why-card reveal"><div class="why-icon">🕒</div><h3>Flexible Timings</h3><p>Weekday and weekend batches to fit around school schedules and other commitments.</p></div>
+      <div class="why-card reveal"><div class="why-icon">🕒</div><h3>Flexible Timings</h3><p>Open 24/7 — weekday and weekend batches to fit around school schedules and other commitments.</p></div>
     </div>
   </div>
 </section>
@@ -802,7 +832,7 @@ section{padding:88px 0}
       <div class="placeholder-icon">💬</div>
       <h3>Your review could be here</h3>
       <p>Have you studied at Dee Academy? We'd love to hear about your experience. Send us a message and we'll feature your feedback on this page.</p>
-      <a href="#contact" class="btn btn-ghost btn-sm">Share Your Experience →</a>
+      <a href="https://wa.me/94701038772?text=Hi%20Dee%20Academy,%20I'd%20like%20to%20share%20my%20review." target="_blank" class="btn btn-ghost btn-sm">Share Your Experience →</a>
     </div>
   </div>
 </section>
@@ -829,8 +859,12 @@ section{padding:88px 0}
             <div><b>Email</b><a href="mailto:deacademy94@gmail.com">deacademy94@gmail.com</a></div>
           </div>
           <div class="info-item">
+            <div class="info-icon">💬</div>
+            <div><b>WhatsApp Instant Chat</b><a href="https://wa.me/94701038772" target="_blank">Start a conversation →</a></div>
+          </div>
+          <div class="info-item">
             <div class="info-icon">🕒</div>
-            <div><b>Class Hours</b><span>Weekdays 3.00 PM – 8.00 PM · Saturday 8.00 AM – 5.00 PM</span></div>
+            <div><b>Class Hours</b><span>Open 24/7</span></div>
           </div>
           <div class="info-item">
             <div class="info-icon">🌐</div>
@@ -881,7 +915,7 @@ section{padding:88px 0}
   <div class="cta-band reveal">
     <h2>Ready to make maths your strongest subject?</h2>
     <p>Join Dee Academy for Grade 9–11 mathematics in English or Sinhala medium — with daily quizzes, unit tests and term exams that keep progress on track.</p>
-    <a href="#contact" class="btn btn-accent">Reserve Your Seat →</a>
+    <a href="https://wa.me/94701038772?text=Hi%20Dee%20Academy,%20I'd%20like%20to%20reserve%20a%20seat." target="_blank" class="btn btn-accent">Reserve Your Seat →</a>
   </div>
 </div>
 
@@ -899,7 +933,7 @@ section{padding:88px 0}
           <a href="#" aria-label="Facebook">Fb</a>
           <a href="#" aria-label="YouTube">Yt</a>
           <a href="#" aria-label="Instagram">Ig</a>
-          <a href="https://wa.me/94701038772" aria-label="WhatsApp">Wa</a>
+          <a href="https://wa.me/94701038772" aria-label="WhatsApp" target="_blank">Wa</a>
         </div>
       </div>
       <div class="footer-col">
@@ -929,7 +963,7 @@ section{padding:88px 0}
         <ul>
           <li><a href="tel:+94701038772">+94 70 103 8772</a></li>
           <li><a href="mailto:deacademy94@gmail.com">deacademy94@gmail.com</a></li>
-          <li><a href="#contact">Weekdays 3 PM – 8 PM</a></li>
+          <li><a href="#contact">Open 24/7</a></li>
           <li><a href="#contact">English &amp; Sinhala Medium</a></li>
         </ul>
       </div>
