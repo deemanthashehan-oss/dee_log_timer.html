@@ -173,33 +173,6 @@ section{padding:88px 0}
 .medium-note{max-width:760px;margin:36px auto 0;text-align:center;background:rgba(37,99,235,.06);border:1px dashed rgba(37,99,235,.3);border-radius:14px;padding:18px 24px;font-size:.92rem;color:#334155}
 .medium-note strong{color:var(--navy)}
 
-/* RESOURCE LIBRARY SECTION */
-.resources-section{background:var(--bg)}
-.resource-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin-bottom:48px}
-.resource-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;transition:transform .3s ease, box-shadow .3s ease}
-.resource-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.res-icon{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;margin-bottom:16px}
-.ri-pdf{background:rgba(239,68,68,.1);color:#ef4444}
-.ri-doc{background:rgba(37,99,235,.1);color:var(--primary)}
-.ri-vid{background:rgba(16,185,129,.1);color:var(--mint)}
-.resource-card h4{font-size:1.05rem;font-weight:700;margin-bottom:6px;color:var(--navy)}
-.resource-card p{font-size:.88rem;color:var(--muted);margin-bottom:20px;flex:1}
-.resource-card .btn{align-self:flex-start}
-
-/* Upload Portal */
-.upload-portal{background:#fff;border:2px dashed var(--line);border-radius:20px;padding:40px 30px;text-align:center;transition:border-color .3s ease, background .3s ease}
-.upload-portal:hover{border-color:var(--primary);background:rgba(37,99,235,.02)}
-.upload-portal h3{font-size:1.3rem;font-weight:700;color:var(--navy);margin-bottom:8px}
-.upload-portal p{font-size:.9rem;color:var(--muted);margin-bottom:24px}
-.drop-zone{border:2px dashed var(--primary);border-radius:16px;padding:40px 20px;background:rgba(37,99,235,.04);cursor:pointer;transition:background .3s ease}
-.drop-zone.dragover{background:rgba(37,99,235,.1);border-color:var(--primary-dark)}
-.drop-icon{font-size:2.5rem;margin-bottom:10px;display:block}
-.drop-text{font-size:.95rem;font-weight:600;color:var(--primary)}
-.drop-text .browse{text-decoration:underline;color:var(--primary-dark)}
-.file-list{margin-top:20px;text-align:left;display:grid;gap:10px}
-.file-item{display:flex;align-items:center;justify-content:space-between;background:var(--bg);padding:12px 16px;border-radius:10px;border:1px solid var(--line);font-size:.85rem;color:var(--navy)}
-.file-item .remove-file{color:#ef4444;cursor:pointer;font-weight:bold;font-size:1.1rem;line-height:1}
-
 /* CALCULATOR APP */
 .calculators{background:#fff}
 .calc-app{background:linear-gradient(160deg,#0f172a 0%,#1e293b 100%);border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);color:#e2e8f0;position:relative}
@@ -366,8 +339,6 @@ section{padding:88px 0}
   .calc-app-head h3{font-size:1rem}
   .calc-panel{padding:18px}
   .calc-tabs-nav button{font-size:.75rem;padding:7px 12px}
-  .upload-portal{padding:24px 16px}
-  .drop-zone{padding:30px 10px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none !important;transition:none !important}
@@ -392,7 +363,6 @@ section{padding:88px 0}
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#classes">Classes</a>
-      <a href="#resources">Resources</a>
       <a href="#calculators">Calculators</a>
       <a href="#why">Why Us</a>
       <a href="#reviews">Reviews</a>
@@ -421,7 +391,7 @@ section{padding:88px 0}
       </p>
       <div class="hero-actions">
         <a href="#contact" class="btn btn-accent">Book a Free Trial Class →</a>
-        <a href="#resources" class="btn btn-ghost">View Study Materials</a>
+        <a href="#calculators" class="btn btn-ghost">Try Our Calculators</a>
       </div>
       <div class="hero-badges">
         <div class="hero-badge"><span class="dot">✓</span> English &amp; Sinhala medium</div>
@@ -594,50 +564,6 @@ section{padding:88px 0}
 
     <div class="medium-note reveal">
       <strong>Please note:</strong> English medium and Sinhala medium classes are conducted separately. When you enquire, let us know which medium and grade you need.
-    </div>
-  </div>
-</section>
-
-<!-- RESOURCE LIBRARY SECTION -->
-<section id="resources" class="resources-section">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Resource Library</span>
-      <h2>Study Materials &amp; Past Papers</h2>
-      <p>Access important notes, past papers, and model answers uploaded by Dee Academy.</p>
-    </div>
-
-    <div class="resource-grid">
-      <div class="resource-card reveal">
-        <div class="res-icon ri-pdf">📄</div>
-        <h4>Grade 10 Algebra Notes</h4>
-        <p>Comprehensive notes covering indices, equations, and graphs.</p>
-        <a href="#" class="btn btn-primary btn-sm">Download PDF</a>
-      </div>
-      <div class="resource-card reveal">
-        <div class="res-icon ri-doc">📝</div>
-        <h4>O/L 2023 Model Paper</h4>
-        <p>Full model paper with detailed marking scheme.</p>
-        <a href="#" class="btn btn-primary btn-sm">Download PDF</a>
-      </div>
-      <div class="resource-card reveal">
-        <div class="res-icon ri-vid">🎥</div>
-        <h4>Geometry Video Lesson</h4>
-        <p>Recorded lesson on circle theorems.</p>
-        <a href="#" class="btn btn-primary btn-sm">Watch Video</a>
-      </div>
-    </div>
-
-    <!-- Upload Portal -->
-    <div class="upload-portal reveal">
-      <h3>Teacher Upload Portal</h3>
-      <p>Drag and drop files here to upload new materials (Demo UI).</p>
-      <div class="drop-zone" id="dropZone">
-        <span class="drop-icon">☁️</span>
-        <span class="drop-text">Drag &amp; drop files or <span class="browse">browse</span></span>
-        <input type="file" id="fileInput" multiple hidden>
-      </div>
-      <div id="fileList" class="file-list"></div>
     </div>
   </div>
 </section>
@@ -900,11 +826,7 @@ section{padding:88px 0}
           </div>
           <div class="info-item">
             <div class="info-icon">✉️</div>
-            <div><b>Email</b><a href="mailto:info@deeacademy.com">info@deeacademy.com</a></div>
-          </div>
-          <div class="info-item">
-            <div class="info-icon">📍</div>
-            <div><b>Class Location</b><span>No. 25, Main Street, Your City</span></div>
+            <div><b>Email</b><a href="mailto:deacademy94@gmail.com">deacademy94@gmail.com</a></div>
           </div>
           <div class="info-item">
             <div class="info-icon">🕒</div>
@@ -986,7 +908,6 @@ section{padding:88px 0}
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About Us</a></li>
           <li><a href="#classes">Classes</a></li>
-          <li><a href="#resources">Resources</a></li>
           <li><a href="#calculators">Calculators</a></li>
           <li><a href="#why">Why Us</a></li>
           <li><a href="#reviews">Reviews</a></li>
@@ -1007,8 +928,7 @@ section{padding:88px 0}
         <h4>Contact</h4>
         <ul>
           <li><a href="tel:+94701038772">+94 70 103 8772</a></li>
-          <li><a href="mailto:info@deeacademy.com">info@deeacademy.com</a></li>
-          <li><a href="#contact">No. 25, Main Street, Your City</a></li>
+          <li><a href="mailto:deacademy94@gmail.com">deacademy94@gmail.com</a></li>
           <li><a href="#contact">Weekdays 3 PM – 8 PM</a></li>
           <li><a href="#contact">English &amp; Sinhala Medium</a></li>
         </ul>
@@ -1272,45 +1192,6 @@ section{padding:88px 0}
       '<div style="margin-top:6px">log₁₀(' + fmt(val, 4) + ') = <b style="color:#fbbf24;font-size:1.2rem">' + fmt(logVal, 4) + '</b></div>'
     );
   };
-
-  /* Drag and Drop Upload Simulation */
-  const dropZone = document.getElementById('dropZone');
-  const fileInput = document.getElementById('fileInput');
-  const fileList = document.getElementById('fileList');
-
-  dropZone.addEventListener('click', () => fileInput.click());
-
-  dropZone.addEventListener('dragover', (e) => {
-    e.preventDefault();
-    dropZone.classList.add('dragover');
-  });
-
-  dropZone.addEventListener('dragleave', () => {
-    dropZone.classList.remove('dragover');
-  });
-
-  dropZone.addEventListener('drop', (e) => {
-    e.preventDefault();
-    dropZone.classList.remove('dragover');
-    handleFiles(e.dataTransfer.files);
-  });
-
-  fileInput.addEventListener('change', (e) => {
-    handleFiles(e.target.files);
-  });
-
-  function handleFiles(files) {
-    for (let i = 0; i < files.length; i++) {
-      const file = files[i];
-      const fileItem = document.createElement('div');
-      fileItem.className = 'file-item';
-      fileItem.innerHTML = `
-        <span>📄 ${file.name} (${(file.size / 1024).toFixed(1)} KB)</span>
-        <span class="remove-file" onclick="this.parentElement.remove()">✕</span>
-      `;
-      fileList.appendChild(fileItem);
-    }
-  }
 
   const form = document.getElementById('enquiryForm');
   const formMsg = document.getElementById('formMsg');
