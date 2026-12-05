@@ -7,6 +7,9 @@
 <meta name="description" content="Dee Academy — local syllabus mathematics for Grade 9, 10 and 11 in English and Sinhala medium. Daily quizzes, unit tests, term exams, revision and paper classes, plus free O/L calculators." />
 <meta name="author" content="Dee Academy" />
 
+<!-- FAVICON (Browser Tab Icon) -->
+<link rel="icon" type="image/jpeg" href="logo.jpg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -76,7 +79,18 @@ section{padding:88px 0}
 .site-header.scrolled{border-bottom-color:var(--line);box-shadow:0 6px 24px rgba(15,23,42,.06)}
 .nav-wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
 .brand{display:flex;align-items:center;gap:12px}
-.brand-mark{width:44px;height:44px;border-radius:13px;flex-shrink:0;display:grid;place-items:center;background:linear-gradient(135deg,var(--primary),var(--navy));color:#fff;font-family:'Poppins',sans-serif;font-weight:800;font-size:1.25rem;box-shadow:0 8px 18px rgba(37,99,235,.32)}
+
+/* NEW LOGO STYLES */
+.brand-logo{
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--navy); /* Matches logo background to blend edges */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  border: 2px solid rgba(255,255,255,0.8);
+}
+
 .brand-text{display:flex;flex-direction:column;line-height:1.15}
 .brand-text strong{font-size:1.12rem;font-weight:800;letter-spacing:-.2px}
 .brand-text small{font-size:.68rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
@@ -108,7 +122,7 @@ section{padding:88px 0}
 .math-card h3{color:#fff;font-size:1.05rem;margin-bottom:20px;display:flex;align-items:center;gap:9px}
 .math-card h3 span{width:9px;height:9px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px var(--mint)}
 
-/* NEW CHALLENGE CARD STYLES */
+/* CHALLENGE CARD STYLES */
 .challenge-box {
   background: rgba(0,0,0,.2);
   border-radius: 14px;
@@ -427,7 +441,8 @@ section{padding:88px 0}
 <header class="site-header" id="header">
   <div class="container nav-wrap">
     <a href="#home" class="brand" aria-label="Dee Academy home">
-      <span class="brand-mark">D</span>
+      <!-- NEW LOGO IMAGE ADDED HERE -->
+      <img src="logo.jpg" alt="Dee Academy Logo" class="brand-logo">
       <span class="brand-text">
         <strong>Dee Academy</strong>
         <small>Mathematics • Grade 9–11 • English &amp; Sinhala</small>
@@ -474,7 +489,7 @@ section{padding:88px 0}
       </div>
     </div>
     <div class="hero-visual">
-      <!-- NEW CHALLENGE CARD -->
+      <!-- CHALLENGE CARD -->
       <div class="math-card">
         <h3><span></span> Daily Math Challenge</h3>
         <div class="challenge-box">
@@ -976,7 +991,8 @@ section{padding:88px 0}
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="#home" class="brand">
-          <span class="brand-mark">D</span>
+          <!-- NEW LOGO IMAGE ADDED HERE -->
+          <img src="logo.jpg" alt="Dee Academy Logo" class="brand-logo">
           <span class="brand-text"><strong>Dee Academy</strong><small>Mathematics • Grade 9–11 • English &amp; Sinhala</small></span>
         </a>
         <p>A dedicated mathematics academy helping Grade 9–11 local syllabus students master concepts, build confidence and achieve their best exam results — in English and Sinhala medium.</p>
@@ -1076,9 +1092,7 @@ section{padding:88px 0}
     revealEls.forEach(function (el) { el.classList.add('in'); });
   }
 
-  /* ============================================================
-     NEW: DAILY MATH CHALLENGE LOGIC
-     ============================================================ */
+  /* DAILY MATH CHALLENGE LOGIC */
   const challenges = [
     { q: "Solve for x: 3x + 7 = 22", a: "x = 5" },
     { q: "What is the area of a circle with radius 5 cm? (Use π = 3.14)", a: "78.5 cm²" },
@@ -1103,7 +1117,6 @@ section{padding:88px 0}
     questionEl.textContent = challenges[index].q;
     answerEl.textContent = "Answer: " + challenges[index].a;
     
-    // Reset state
     answerEl.classList.remove('show');
     isAnswerRevealed = false;
     btn.textContent = "Show Answer";
@@ -1125,7 +1138,6 @@ section{padding:88px 0}
   };
 
   window.nextChallenge = function() {
-    // Pick a random challenge different from the current one (if possible)
     let newIndex = currentChallengeIndex;
     while (newIndex === currentChallengeIndex && challenges.length > 1) {
       newIndex = Math.floor(Math.random() * challenges.length);
@@ -1134,7 +1146,6 @@ section{padding:88px 0}
     loadChallenge(currentChallengeIndex);
   };
 
-  // Initialize first challenge on page load
   loadChallenge(0);
 
 
